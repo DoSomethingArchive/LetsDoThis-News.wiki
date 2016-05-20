@@ -6,7 +6,7 @@ We use WordPress Posts to model our News stories. [[All Posts](https://live-ltd-
 * We only display content within the "More Fields" section
     * That means anything in the large Visual / WYSWIYG editor is ignored
     * The News Post image is set by the Photo field. We don't use the "Featured Image" which appears in the sidebar. 
-    * If you've updated the photo, the updated image may not appear for up to 6 minutes because of caching. A quick way to reset the cache is by navigating to Pods Admin > Settings and clearing the cache: ![Pods cache](https://cloud.githubusercontent.com/assets/1236811/13970024/732c3a06-f043-11e5-8929-fc5d63953cf6.png)
+    * If you've updated the photo, the updated image may not appear for up to 6 minutes because of caching. A quick way to reset the cache is by navigating to [Pods Admin > Settings](http://live-ltd-news.pantheonsite.io/wp-admin/admin.php?page=pods-settings) and clearing the cache: [(screenshot)](https://cloud.githubusercontent.com/assets/1236811/13970024/732c3a06-f043-11e5-8929-fc5d63953cf6.png)
 
 
 
