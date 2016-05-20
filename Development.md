@@ -10,3 +10,22 @@ We use WordPress hosted on Pantheon to manage our News content and provide the A
 ## Contributing
 
 You'll need to be added to our Pantheon team in order to push changes to our development/production environments.
+
+We keep this repo as a [clone of the hosted Pantheon repository](https://pantheon.io/docs/guides/collaborative-development/#git-repositories-on-pantheon) for documentation, to open up issues and pull requests.
+
+* Clone repository from Pantheon site to setup the project locally. 
+    * I've had pretty good luck using [Kalabox](http://www.kalabox.io/), which supports Pantheon environments: add your Pantheon credentials and it gives a UI to select a Pantheon site and spin it up locally. It's been a little easier than MAMP or setting up locally on Mac PHP
+
+* Add this `Github LetsDoThis-News` repository [as a remote](https://pantheon.io/docs/guides/collaborative-development/#synchronizing-existing-pantheon-sites-to-github). 
+````
+$ git remote add github git@github.com:DoSomething/LetsDoThis-News.git
+$ git remote -v
+````
+
+* Create a new branch to test work locally, and push the branch to your `github` remote. Open a pull request against `master` in Github for code review (and to close out any issues if applicable)
+
+* Upon merge to `master`, you'll need to update your local `master` and push your new changes to the Pantheon `master`
+````
+git pull github master
+git push origin master
+````
