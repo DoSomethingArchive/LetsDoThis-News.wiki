@@ -1,6 +1,8 @@
 ## Posts
-We use WordPress Posts to model our News stories. [[All Posts](https://live-ltd-news.pantheon.io/wp-admin/edit.php)]
 
+https://live-ltd-news.pantheon.io/wp-admin/edit.php
+
+We use WordPress Posts to model our News stories.
 * Be sure to select a Category in the right sidebar, and that "Uncategorized" is NOT checked
 
 * We only display content within the "More Fields" section
@@ -11,7 +13,10 @@ We use WordPress Posts to model our News stories. [[All Posts](https://live-ltd-
 
 
 ## Categories
-We use WordPress Categories to model our Cause taxonomy vocabulary. [[Edit Categories](https://live-ltd-news.pantheon.io/wp-admin/edit-tags.php?taxonomy=category)]
+
+https://live-ltd-news.pantheon.io/wp-admin/edit-tags.php?taxonomy=category
+
+We use WordPress Categories to model our Cause taxonomy vocabulary.
 
 Public facing fields:
 * Title
