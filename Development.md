@@ -4,7 +4,7 @@ We use WordPress hosted on Pantheon to manage our News content and provide the A
 ## Contributed plugins
 
 ### Pods
-https://wordpress.org/plugins/json-api/
+https://wordpress.org/plugins/pods/
 
 Adds custom fields to our Posts.
 
