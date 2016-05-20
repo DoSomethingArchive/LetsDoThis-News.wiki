@@ -22,10 +22,13 @@ $ git remote add github git@github.com:DoSomething/LetsDoThis-News.git
 $ git remote -v
 ````
 
-* Create a new branch to test work locally, and push the branch to your `github` remote. Open a pull request against `master` in Github for code review (and to close out any issues if applicable)
+* Create a new branch to test work locally, and push the branch to your `github` remote. Open a [pull request](https://github.com/DoSomething/LetsDoThis-News/pulls?q=is%3Apr+is%3Aclosed) against `master` in Github for code review (and to close out any issues if applicable)
 
-* Upon merge to `master`, you'll need to update your local `master` and push your new changes to the Pantheon `master`
+* Upon merge to `master`, you'll need to update your local `master` and push your new changes to the Pantheon `master`. Pushing to `master` on Pantheon will magically deploy the changes to our development environment.
+
 ````
 git pull github master
 git push origin master
 ````
+
+* Code is deployed to our test and production environments via the web Pantheon admin UI. 
